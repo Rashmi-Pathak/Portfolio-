@@ -217,6 +217,54 @@ export function ProjectThumbnail({ project, className = "" }: ProjectThumbnailPr
         </div>
       )}
 
+      {project.visualTheme === "designportfolio" && (
+        <div className="my-auto flex flex-col items-center justify-center gap-1.5 pt-1">
+          <svg viewBox="0 0 180 68" className="h-16 w-full" aria-hidden="true">
+            <rect
+              x="22"
+              y="10"
+              width="36"
+              height="48"
+              rx="3"
+              fill="#191D21"
+              stroke="#D6A15B"
+              strokeOpacity="0.65"
+              strokeWidth="1.4"
+            />
+            <rect
+              x="72"
+              y="6"
+              width="36"
+              height="56"
+              rx="3"
+              fill="#221A14"
+              stroke="#F4A261"
+              strokeWidth="1.6"
+            />
+            <rect
+              x="122"
+              y="10"
+              width="36"
+              height="48"
+              rx="3"
+              fill="#191D21"
+              stroke="#91A58D"
+              strokeOpacity="0.65"
+              strokeWidth="1.4"
+            />
+            <circle cx="90" cy="28" r="9" fill="#D6A15B" fillOpacity="0.85" />
+            <path
+              d="M78 48 L90 38 L102 48"
+              fill="none"
+              stroke="#F5F1E9"
+              strokeOpacity="0.7"
+              strokeWidth="1.4"
+              strokeLinecap="round"
+            />
+          </svg>
+        </div>
+      )}
+
       <div className="flex items-center justify-between pt-1 font-mono text-[8px] text-warm-cream/50">
         <span>{project.category[0]}</span>
         <span className="text-amber/80">#{project.number}</span>

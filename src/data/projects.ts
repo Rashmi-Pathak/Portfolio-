@@ -58,7 +58,8 @@ export interface ProjectItem {
     | "edusphere"
     | "bluestock"
     | "gharkataste"
-    | "keyboardbreaker";
+    | "keyboardbreaker"
+    | "designportfolio";
 }
 
 export const PROJECT_CATEGORIES: readonly ProjectCategoryMeta[] = [
@@ -651,6 +652,34 @@ export const PROJECTS: readonly ProjectItem[] = [
     ],
     featured: false,
     visualTheme: "keyboardbreaker",
+  },
+  {
+    id: "design-portfolio",
+    number: "017",
+    name: "Design Portfolio",
+    shortDescription: "Interactive 3D WebGL Exhibition Portfolio.",
+    fullDescription:
+      "An interactive 3D WebGL textile design exhibition featuring an infinite gallery corridor, curated thematic rooms (Lullaby, Desi Dreamscape, Gulabi Sheher, Beyond Red, Neela Circus), asynchronous shader compilation, and adaptive device-tier performance.",
+    category: ["Creative", "Full Stack"],
+    technologies: [
+      "React 19",
+      "Three.js",
+      "React Three Fiber",
+      "GSAP",
+      "Vite",
+      "React Router",
+    ],
+    features: [
+      "Interactive 3D WebGL infinite corridor & exhibition rooms",
+      "Asynchronous shader compilation & adaptive device-tier DPR",
+      "Curated thematic rooms with baked global lighting",
+      "Semantic SEO fallback & smooth GSAP camera transitions",
+    ],
+    githubUrl: "https://github.com/Rashmi-Pathak/Design-Portfolio",
+    liveUrl: "https://surabhichaudhary.vercel.app",
+    screenshots: [],
+    featured: false,
+    visualTheme: "designportfolio",
   },
 ];
 
